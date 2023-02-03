@@ -1,0 +1,2 @@
+Connect container
+`docker compose exec python3 bash`
